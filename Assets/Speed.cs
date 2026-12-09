@@ -1,0 +1,43 @@
+using Unity.VisualScripting;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class Speed : MonoBehaviour
+{
+    public static double speed = 0 ;
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public void setSpeedToOne()
+    {
+        speed = 1.0 ;
+    }
+
+    public void setSpeedToOneFive()
+    {
+        speed = 1.5 ;
+    }
+
+    public void setSpeedToTwo()
+    {
+        speed = 2.0 ;
+    }
+
+    public void transition()
+    {
+        gameObject.GetComponent<SpriteRenderer>().enabled = false ;
+        GameObject.Find("Start_page").GetComponent<SpriteRenderer>().enabled = true ;
+        Destroy(GameObject.Find("Canvas")) ;
+        // GameObject.Find("Start").gameObject.GetComponent<Button>().enabled = true ;
+    }
+}
