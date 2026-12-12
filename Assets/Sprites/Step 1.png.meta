@@ -1,16 +1,16 @@
 fileFormatVersion: 2
-guid: 8a3796def67fe7f439f6f5565b2ad77a
+guid: b3705e864360ded48a8a5416c4467600
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5496287349669571106
-    second: Step 1_0
+      213: -8902457076641337835
+    second: Character 2.2(1)_0
   - first:
-      213: -3484532803106909135
-    second: Step 1_1
+      213: 1161536796172805638
+    second: Character 2.2(1)_1
   - first:
-      213: -2934821881689012067
-    second: Step 1_2
+      213: 3570510891208757488
+    second: Character 2.2(1)_2
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,9 +52,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -121,7 +121,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Step 1_0
+      name: Character 2.2(1)_0
       rect:
         serializedVersion: 2
         x: 16
@@ -136,14 +136,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ed5d87ba6c349b3b0800000000000000
-      internalID: -5496287349669571106
+      spriteID: 51e61aeb47e147480800000000000000
+      internalID: -8902457076641337835
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Step 1_1
+      name: Character 2.2(1)_1
       rect:
         serializedVersion: 2
         x: 19
@@ -158,14 +158,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 134dd9e90e374afc0800000000000000
-      internalID: -3484532803106909135
+      spriteID: 606ec61ef8b9e1010800000000000000
+      internalID: 1161536796172805638
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Step 1_2
+      name: Character 2.2(1)_2
       rect:
         serializedVersion: 2
         x: 16
@@ -180,8 +180,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d9802e64c0b6547d0800000000000000
-      internalID: -2934821881689012067
+      spriteID: 0f05929fcb00d8130800000000000000
+      internalID: 3570510891208757488
       vertices: []
       indices: 
       edges: []
@@ -190,7 +190,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -200,9 +200,9 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Step 1_0: -5496287349669571106
-      Step 1_1: -3484532803106909135
-      Step 1_2: -2934821881689012067
+      Character 2.2(1)_0: -8902457076641337835
+      Character 2.2(1)_1: 1161536796172805638
+      Character 2.2(1)_2: 3570510891208757488
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

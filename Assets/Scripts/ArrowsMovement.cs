@@ -42,12 +42,6 @@ public class ArrowsMovement : MonoBehaviour
     public void startGame()
     {
         gameStarted = true ;
-
-        int index = Random.Range(0,4) ;
-        arrow = Instantiate(arrowsPrefab[index], positions[index], Quaternion.identity) ;
-
-        arrow.GetComponent<MoveArrows>().Move() ;
-
     }
 
 
