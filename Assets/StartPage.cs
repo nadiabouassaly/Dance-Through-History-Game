@@ -20,6 +20,13 @@ public class StartPage : MonoBehaviour
         {
             gameObject.GetComponent<SpriteRenderer>().enabled = false ;
             Destroy(GameObject.Find("Canvas (1)")) ;
+            SpriteRenderer[] renderers = GameObject.Find("Arrows Spots").GetComponentsInChildren<SpriteRenderer>() ;
+
+            foreach (SpriteRenderer sr in renderers)
+            {
+                sr.enabled = true ;
+            }
+
         }
     }
 
