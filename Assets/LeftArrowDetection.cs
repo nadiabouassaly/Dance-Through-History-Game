@@ -16,6 +16,7 @@ public class LeftArrowDetection : MonoBehaviour
     {
         if(Keyboard.current.leftArrowKey.wasPressedThisFrame && inRange == true)
         {
+            print("good job!") ;
             inRange = false ;
         }
     }
@@ -23,7 +24,7 @@ public class LeftArrowDetection : MonoBehaviour
     void OnTriggerStay2D(Collider2D other)
     {
         GameObject arrow = other.gameObject ;
-
+        
         if(arrow.transform.position.y >= -3.1 && arrow.transform.position.y <= -2.3)
         inRange = true ;
     }

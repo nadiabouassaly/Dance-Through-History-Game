@@ -16,6 +16,7 @@ public class rightArrowDetection : MonoBehaviour
     {
         if(Keyboard.current.rightArrowKey.wasPressedThisFrame && inRange == true)
         {
+            print("good job!") ;
             inRange = false ;
         }
     }
