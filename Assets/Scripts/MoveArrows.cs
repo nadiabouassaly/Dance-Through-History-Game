@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class MoveArrows : MonoBehaviour
 {
@@ -14,9 +15,10 @@ public class MoveArrows : MonoBehaviour
     {
         if (isMoving == true)
         {
-            transform.position += Vector3.down * 1f * Time.deltaTime;
+            transform.position += Vector3.down * 0.9f * Time.deltaTime;
 
         }
+
     }
 
     public void Move()

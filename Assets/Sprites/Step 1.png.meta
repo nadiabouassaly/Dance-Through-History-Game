@@ -1,16 +1,10 @@
 fileFormatVersion: 2
-guid: b3705e864360ded48a8a5416c4467600
+guid: a7e56b6b84e478448b06986a3a520c49
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8902457076641337835
-    second: Character 2.2(1)_0
-  - first:
-      213: 1161536796172805638
-    second: Character 2.2(1)_1
-  - first:
-      213: 3570510891208757488
-    second: Character 2.2(1)_2
+      213: -5496287349669571106
+    second: Step 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -52,9 +46,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -121,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Character 2.2(1)_0
+      name: Step 1_0
       rect:
         serializedVersion: 2
-        x: 16
-        y: 547
-        width: 7
-        height: 10
+        x: 17
+        y: 17
+        width: 589
+        height: 721
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -136,52 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 51e61aeb47e147480800000000000000
-      internalID: -8902457076641337835
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Character 2.2(1)_1
-      rect:
-        serializedVersion: 2
-        x: 19
-        y: 108
-        width: 351
-        height: 767
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 606ec61ef8b9e1010800000000000000
-      internalID: 1161536796172805638
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Character 2.2(1)_2
-      rect:
-        serializedVersion: 2
-        x: 16
-        y: 532
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 0f05929fcb00d8130800000000000000
-      internalID: 3570510891208757488
+      spriteID: ed5d87ba6c349b3b0800000000000000
+      internalID: -5496287349669571106
       vertices: []
       indices: 
       edges: []
@@ -190,7 +140,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: 
     internalID: 0
     vertices: []
     indices: 
@@ -200,9 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Character 2.2(1)_0: -8902457076641337835
-      Character 2.2(1)_1: 1161536796172805638
-      Character 2.2(1)_2: 3570510891208757488
+      Step 1_0: -5496287349669571106
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

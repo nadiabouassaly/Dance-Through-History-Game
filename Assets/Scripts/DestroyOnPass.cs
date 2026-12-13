@@ -16,7 +16,6 @@ public class DestroyOnPass : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        print("collision") ;
         Destroy(other.gameObject) ;
     }
 }

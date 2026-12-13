@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: cc6bea6eb007b9a4fbe699828288c943
+guid: 022241a5cf321364d879b1e277f1663e
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 0
+  spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -118,10 +118,10 @@ TextureImporter:
       name: Step 3_0
       rect:
         serializedVersion: 2
-        x: 9
-        y: 1
-        width: 352
-        height: 819
+        x: 7
+        y: 25
+        width: 626
+        height: 720
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

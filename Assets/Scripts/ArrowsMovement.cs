@@ -8,16 +8,22 @@ public class ArrowsMovement : MonoBehaviour
     public GameObject[] arrowsPrefab;
 
     private bool gameStarted = false ;
-    private Vector2[] positions = {new Vector2(-6.37f, 5.76f), new Vector2(-4.109f, 5.76f), new Vector2(-2.125f, 5.76f), new Vector2(-0.004f, 5.76f)};
-
+    private Vector2[] positions ;
     private GameObject arrow; 
-    private float timerToWait = 3 ;
+    private float timerToWait = 2 ;
     private float time = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        Transform parent = GameObject.Find("Arrows Spots").transform;
+
+        positions = new Vector2[parent.childCount];
+
+        for (int i = 0; i < parent.childCount; i++)
+        {
+            positions[i] = new Vector2(parent.GetChild(i).position.x, 5.76f);
+        }
     }
 
     // Update is called once per frame
