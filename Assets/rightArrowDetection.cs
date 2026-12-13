@@ -5,6 +5,10 @@ public class rightArrowDetection : MonoBehaviour
 {
     private bool inRange = false ;
 
+    private  GameObject arrow ;
+
+    public ParticleSystem particles ;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -16,16 +20,19 @@ public class rightArrowDetection : MonoBehaviour
     {
         if(Keyboard.current.rightArrowKey.wasPressedThisFrame && inRange == true)
         {
-            print("good job!") ;
+            ParticleSystem effect = Instantiate(particles, arrow.transform.position, Quaternion.identity) ;
+            effect.Play() ;
             inRange = false ;
+
+            Destroy(arrow) ;
         }
     }
 
     void OnTriggerStay2D(Collider2D other)
     {
-        GameObject arrow = other.gameObject ;
+        arrow = other.gameObject ;
 
-        if(arrow.transform.position.y >= -3.1 && arrow.transform.position.y <= -2.3)
+        if(arrow.transform.position.y >= -2.9 && arrow.transform.position.y <= -2.6)
         inRange = true ;
     }
 

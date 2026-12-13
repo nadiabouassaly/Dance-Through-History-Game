@@ -1,9 +1,13 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class DownArrowDetect : MonoBehaviour
 {
     private bool inRange = false ;
+    public ParticleSystem particles;
+
+    private GameObject arrow ;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -16,15 +20,19 @@ public class DownArrowDetect : MonoBehaviour
     {
         if(Keyboard.current.downArrowKey.wasPressedThisFrame && inRange == true)
         {
+            ParticleSystem effect = Instantiate(particles, arrow.transform.position, Quaternion.identity) ;
+            effect.Play() ;
             inRange = false ;
+
+            Destroy(arrow) ;
         }
     }
 
     void OnTriggerStay2D(Collider2D other)
     {
-        GameObject arrow = other.gameObject ;
+        arrow = other.gameObject ;
 
-        if(arrow.transform.position.y >= -3.1 && arrow.transform.position.y <= -2.3)
+        if(arrow.transform.position.y >= -2.9 && arrow.transform.position.y <= -2.55)
         inRange = true ;
     }
 
