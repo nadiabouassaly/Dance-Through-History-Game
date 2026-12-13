@@ -15,7 +15,7 @@ public class MoveArrows : MonoBehaviour
     {
         if (isMoving == true)
         {
-            transform.position += Vector3.down * 0.9f * Time.deltaTime;
+            transform.position += Vector3.down * Speed.speed  * Time.deltaTime;
 
         }
 

@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class Speed : MonoBehaviour
 {
-    public static double speed = 0 ;
+    public static float speed = 0 ;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,17 +20,17 @@ public class Speed : MonoBehaviour
 
     public void setSpeedToOne()
     {
-        speed = 1.0 ;
+        speed = 1.0f ;
     }
 
     public void setSpeedToOneFive()
     {
-        speed = 1.5 ;
+        speed = 1.5f ;
     }
 
     public void setSpeedToTwo()
     {
-        speed = 2.0 ;
+        speed = 2.0f ;
     }
 
     public void transition()

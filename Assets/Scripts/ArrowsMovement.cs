@@ -16,6 +16,7 @@ public class ArrowsMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+
         Transform parent = GameObject.Find("Arrows Spots").transform;
 
         positions = new Vector2[parent.childCount];
@@ -29,6 +30,19 @@ public class ArrowsMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+        if(Speed.speed == 1.5)
+        {
+            print("less time") ;
+            timerToWait = 1.5f ;
+        }
+
+        if(Speed.speed == 2)
+        {
+            print("even less") ;
+            timerToWait = 1f ;
+        }
+        
         time += Time.deltaTime ;
 
         if(gameStarted == true && time >= timerToWait)
