@@ -2,10 +2,11 @@ using UnityEngine;
 
 public class StartPage : MonoBehaviour
 {
+    SpriteRenderer[] renderers ;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        renderers = GameObject.Find("Arrows Spots").GetComponentsInChildren<SpriteRenderer>() ;
     }
 
     // Update is called once per frame
@@ -20,7 +21,6 @@ public class StartPage : MonoBehaviour
         {
             gameObject.GetComponent<SpriteRenderer>().enabled = false ;
             Destroy(GameObject.Find("Canvas (1)")) ;
-            SpriteRenderer[] renderers = GameObject.Find("Arrows Spots").GetComponentsInChildren<SpriteRenderer>() ;
 
             foreach (SpriteRenderer sr in renderers)
             {

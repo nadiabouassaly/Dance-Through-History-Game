@@ -13,6 +13,8 @@ public class ArrowsMovement : MonoBehaviour
     private float timerToWait = 2 ;
     private float time = 0;
 
+    public static int currentPage = 1 ;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -33,13 +35,11 @@ public class ArrowsMovement : MonoBehaviour
 
         if(Speed.speed == 1.5)
         {
-            print("less time") ;
             timerToWait = 1.5f ;
         }
 
         if(Speed.speed == 2)
         {
-            print("even less") ;
             timerToWait = 1f ;
         }
         
