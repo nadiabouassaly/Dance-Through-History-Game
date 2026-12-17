@@ -32,7 +32,7 @@ public class LeftArrowDetection : MonoBehaviour
                 animator.SetInteger("currentStep", current+1); 
             }
 
-            else if(current != 5)
+            else if(animatorName != "Mother" && current != 5)
             {
                 animator.SetInteger("currentStep", current+1); 
             }

@@ -32,7 +32,7 @@ public class DownArrowDetect : MonoBehaviour
                 animator.SetInteger("currentStep", current+1); 
             }
 
-            else if(current != 5)
+            else if(animatorName != "Mother" && current != 5)
             {
                 animator.SetInteger("currentStep", current+1); 
             }
@@ -42,6 +42,9 @@ public class DownArrowDetect : MonoBehaviour
                 animator.SetInteger("currentStep", 1) ;
             }
 
+            Debug.Log("Animator name: " + animatorName);
+            Debug.Log("Current step: " + current);            
+            
             ParticleSystem effect = Instantiate(particles, arrow.transform.position, Quaternion.identity) ;
             effect.Play() ;
             inRange = false ;

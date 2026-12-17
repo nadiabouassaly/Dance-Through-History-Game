@@ -27,6 +27,9 @@ public class MenuScript : MonoBehaviour
         GameObject.Find("Restart").GetComponent<Button>().interactable = false ;
         GameObject.Find("Resume").GetComponent<Button>().interactable = false ;
         GameObject.Find("Exit").GetComponent<Button>().interactable = false ;
+
+        MoveArrows.isMoving = true ;
+        ArrowsMovement.gameStarted = true ;
     }
 
     public void onSettingsClick()
@@ -37,5 +40,27 @@ public class MenuScript : MonoBehaviour
         GameObject.Find("Exit").GetComponent<Button>().interactable = true ;
 
         GameObject.Find("Settings_0").GetComponent<Button>().interactable = false;
+
+        MoveArrows.isMoving = false ;
+        ArrowsMovement.gameStarted = false ;
+        ArrowsMovement.wasPaused = true ;
+    }
+
+    public void Restart()
+    {
+        GameObject[] arrows = GameObject.FindGameObjectsWithTag("Arrow");
+
+        foreach (GameObject arrow in arrows)
+        {
+        Destroy(arrow);
+        }
+
+        AudioSource music = FindAnyObjectByType<AudioSource>();
+        music.time = 0f ;
+
+        Animator anim = FindAnyObjectByType<Animator>() ;
+        anim.SetInteger("currentStep", 1) ;
+
+        Resume() ;
     }
 }

@@ -1,9 +1,10 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class MoveArrows : MonoBehaviour
 {
-    private bool isMoving = false ;
+    public static bool isMoving = false ;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -16,7 +17,6 @@ public class MoveArrows : MonoBehaviour
         if (isMoving == true)
         {
             transform.position += Vector3.down * (Speed.speed+1) * Time.deltaTime;
-
         }
 
     }
@@ -24,5 +24,5 @@ public class MoveArrows : MonoBehaviour
     public void Move()
     {
         isMoving = true ;
-    }
+    }  
 }
