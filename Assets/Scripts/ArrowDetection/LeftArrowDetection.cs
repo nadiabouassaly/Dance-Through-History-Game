@@ -24,6 +24,7 @@ public class LeftArrowDetection : MonoBehaviour
     {
         if(Keyboard.current.leftArrowKey.wasPressedThisFrame && inRange == true)
         {
+            ArrowsMovement.correctArrows++ ;
 
             int current = animator.GetInteger("currentStep") ;
 

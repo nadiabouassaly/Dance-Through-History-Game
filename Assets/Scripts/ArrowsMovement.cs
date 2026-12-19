@@ -13,6 +13,9 @@ public class ArrowsMovement : MonoBehaviour
     private float timerToWait = 1.5f ;
     private float time = 0;
 
+    public static int totalArrows = 0 ;
+    public static int correctArrows = 0 ;
+
     public static int currentPage = 1 ;
     public static bool wasPaused = false ;
 
@@ -59,7 +62,7 @@ public class ArrowsMovement : MonoBehaviour
 
             int index = Random.Range(0,4) ;
             arrow = Instantiate(arrowsPrefab[index], positions[index], Quaternion.identity) ;
-
+            totalArrows++ ;
             arrow.GetComponent<MoveArrows>().Move() ;
 
             yield return new WaitForSeconds(timerToWait);

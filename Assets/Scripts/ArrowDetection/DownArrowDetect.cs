@@ -25,6 +25,8 @@ public class DownArrowDetect : MonoBehaviour
     {
         if(Keyboard.current.downArrowKey.wasPressedThisFrame && inRange == true)
         {
+            ArrowsMovement.correctArrows++ ;
+            
             int current = animator.GetInteger("currentStep") ;
 
             if(animatorName == "Mother" && current != 7)

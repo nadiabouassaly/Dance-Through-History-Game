@@ -2,12 +2,25 @@ using UnityEngine;
 
 public class PlaySong : MonoBehaviour
 {
-    private bool playing = true ;
+    public static bool playing = true ;
+
+    private AudioSource music ;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        if (playing)
+        {
+            GameObject.Find("Music").GetComponent<SpriteRenderer>().enabled = true;
+            
+        }
+
+        else
+        {
+            GameObject.Find("Music").GetComponent<SpriteRenderer>().enabled = false ;
+        }
+
+        music = GetComponent<AudioSource>() ;
     }
 
     // Update is called once per frame
@@ -15,25 +28,26 @@ public class PlaySong : MonoBehaviour
     {
         if(playing == false)
         {
-            GetComponent<AudioSource>().mute = true;
+            music.mute = true;
         }
 
         else
-        GetComponent<AudioSource>().mute = false ;
+        music.mute = false ;
+
+        float currentTime = music.time ;
+
+        if(currentTime >= music.clip.length - 3.5f)
+        ArrowsMovement.gameStarted = false ;
 
     }
 
     public void playSong()
     {
-        GetComponent<AudioSource>().Play() ;
-
+        music.Play() ;
     }
 
     public void buttonClicked()
     {
-
-        print("music button clicked") ;
-
         if (playing)
         {
             playing = false ;

@@ -6,7 +6,10 @@ public class MusicPlayer : MonoBehaviour
     public float startTime = 35f;
     private bool playing = true ;
 
-
+    void Awake()
+    {
+        DontDestroyOnLoad(gameObject);
+    }
     void Start()
     {
         GetComponent<AudioSource>().time = startTime;

@@ -35,9 +35,10 @@ public class Speed : MonoBehaviour
 
     public void transition()
     {
+        
         gameObject.GetComponent<SpriteRenderer>().enabled = false ;
         GameObject.Find("Start_page").GetComponent<SpriteRenderer>().enabled = true ;
         Destroy(GameObject.Find("Canvas")) ;
-        // GameObject.Find("Start").gameObject.GetComponent<Button>().enabled = true ;
+        GameObject.Find("Start").gameObject.GetComponent<Button>().interactable = true ;
     }
 }

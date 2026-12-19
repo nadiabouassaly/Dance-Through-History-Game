@@ -25,6 +25,7 @@ public class rightArrowDetection : MonoBehaviour
     {
         if(Keyboard.current.rightArrowKey.wasPressedThisFrame && inRange == true)
         {
+            ArrowsMovement.correctArrows++ ;
 
             int current = animator.GetInteger("currentStep") ;
 

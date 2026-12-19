@@ -30,6 +30,10 @@ public class MenuScript : MonoBehaviour
 
         MoveArrows.isMoving = true ;
         ArrowsMovement.gameStarted = true ;
+
+        AudioSource music = GameObject.Find("Song").GetComponent<AudioSource>();
+        music.UnPause() ;
+
     }
 
     public void onSettingsClick()
@@ -44,6 +48,11 @@ public class MenuScript : MonoBehaviour
         MoveArrows.isMoving = false ;
         ArrowsMovement.gameStarted = false ;
         ArrowsMovement.wasPaused = true ;
+
+        AudioSource music = GameObject.Find("Song").GetComponent<AudioSource>();
+
+        if(music != null && music.isPlaying)
+        music.Pause() ;
     }
 
     public void Restart()
@@ -55,12 +64,20 @@ public class MenuScript : MonoBehaviour
         Destroy(arrow);
         }
 
-        AudioSource music = FindAnyObjectByType<AudioSource>();
+        AudioSource music = GameObject.Find("Song").GetComponent<AudioSource>();
+
         music.time = 0f ;
+        music.Play() ;
 
         Animator anim = FindAnyObjectByType<Animator>() ;
         anim.SetInteger("currentStep", 1) ;
 
-        Resume() ;
+        GetComponent<SpriteRenderer>().enabled = false ;
+        GameObject.Find("Restart").GetComponent<Button>().interactable = false ;
+        GameObject.Find("Resume").GetComponent<Button>().interactable = false ;
+        GameObject.Find("Exit").GetComponent<Button>().interactable = false ;
+
+        MoveArrows.isMoving = true ;
+        ArrowsMovement.gameStarted = true ;
     }
 }

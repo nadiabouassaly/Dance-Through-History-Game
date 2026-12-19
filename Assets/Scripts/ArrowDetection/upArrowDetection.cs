@@ -25,6 +25,8 @@ public class upArrowDetection : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        ArrowsMovement.correctArrows++ ;
+
         ParticleSystem effect ;
 
         if(Keyboard.current.upArrowKey.wasPressedThisFrame && inRange == true)
