@@ -43,7 +43,7 @@ public class MenuScript : MonoBehaviour
         GameObject.Find("Resume").GetComponent<Button>().interactable = true ;
         GameObject.Find("Exit").GetComponent<Button>().interactable = true ;
 
-        GameObject.Find("Settings_0").GetComponent<Button>().interactable = false;
+        // GameObject.Find("Settings_0").GetComponent<Button>().interactable = false;
 
         MoveArrows.isMoving = false ;
         ArrowsMovement.gameStarted = false ;

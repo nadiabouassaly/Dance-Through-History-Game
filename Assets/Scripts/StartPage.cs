@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class StartPage : MonoBehaviour
 {
@@ -27,6 +28,8 @@ public class StartPage : MonoBehaviour
                 sr.enabled = true ;
             }
 
+            GameObject.Find("Settings_0").GetComponent<SpriteRenderer>().enabled = true ;
+            GameObject.Find("Settings").GetComponent<Button>().interactable = true ;
         }
     }
 
