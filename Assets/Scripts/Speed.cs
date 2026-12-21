@@ -20,6 +20,7 @@ public class Speed : MonoBehaviour
 
     public void setSpeedToOne()
     {
+        print("one") ;
         speed = 1.0f ;
     }
 
@@ -30,6 +31,7 @@ public class Speed : MonoBehaviour
 
     public void setSpeedToTwo()
     {
+        print("speed 2 clicked") ;
         speed = 2.0f ;
     }
 

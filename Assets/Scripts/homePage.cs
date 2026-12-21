@@ -1,9 +1,9 @@
 using System;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class homePage : MonoBehaviour
 {
-    public static int currentPage = 0;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -21,6 +21,7 @@ public class homePage : MonoBehaviour
         gameObject.GetComponent<SpriteRenderer>().enabled = false;
         GameObject button = GameObject.Find("Button") ;
         button.SetActive(false) ;
-        currentPage++ ;
+        GameObject.Find("Skip").GetComponent<SpriteRenderer>().enabled = true ;
+        GameObject.Find("SkipButton").GetComponent<Button>().interactable = true ;
     }
 }

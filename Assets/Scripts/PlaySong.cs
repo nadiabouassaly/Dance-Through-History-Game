@@ -39,6 +39,11 @@ public class PlaySong : MonoBehaviour
         if(currentTime >= music.clip.length - 3.5f)
         ArrowsMovement.gameStarted = false ;
 
+        if(currentTime == music.clip.length)
+        {
+            LevelDoneScript.gameFinished = true ;
+        }
+
     }
 
     public void playSong()
